@@ -1,4 +1,4 @@
-tijdens deze presentatie vertelde Ischa Gast, frontend developer bij Schiphol.nl, over toegankelijkheid en waar je op moet letten bij het maken van een website.
+Tijdens deze presentatie vertelde Ischa Gast, frontend developer bij Schiphol.nl, over toegankelijkheid en waar je op moet letten bij het maken van een website.
 
 **Toegankelijkheid in html**
 
